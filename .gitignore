@@ -1,0 +1,22 @@
+**/.DS_Store
+__pycache__/
+tutorials/*/*.csv
+tutorials/*/*.pkl
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+.env
+# data & model artifacts — adjust to your layout
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.npz
+checkpoints/
+wandb/
+.claude/
+
+# tutorial output figures (regenerated on run)
+tutorials/*.png

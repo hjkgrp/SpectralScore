@@ -1,0 +1,26 @@
+name: SpectralScore
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - faiss-cpu
+  - numpy
+  - scipy
+  - pandas
+  - scikit-learn
+  - numba
+  - rdkit
+  - python-igraph
+  - leidenalg
+  - matplotlib
+  - seaborn
+  - jupyterlab
+  - tqdm
+  - psutil
+  - joblib
+  - pip
+  - pip:
+      - py3Dmol
+      - git+https://github.com/hjkgrp/molSimplify.git
+
